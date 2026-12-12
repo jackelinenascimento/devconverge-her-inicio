@@ -133,8 +133,8 @@ viver uma situação de desrespeito, procure a equipe de organização."
 ## Slide 17 — Conecte-se com o evento
 
 "Para não perder nada: o QR Code da programação completa está no site
-do evento, e o grupo de WhatsApp dos participantes é o canal oficial
-para avisos e trocas durante o dia. Escaneie agora e já entre no grupo."
+do evento, e quem vai participar do Ideathon já pode entrar no grupo
+de WhatsApp pelo QR Code ao lado. Escaneie agora."
 
 ## Slide 18 — Abertura oficial
 
