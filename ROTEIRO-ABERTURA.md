@@ -126,6 +126,8 @@ identificada com a camiseta da Connect Byte."
 
 "Antes de começar, alguns combinados simples: a programação e os
 ambientes estão no site do evento — e o evento segue até as 17h30.
+Todas as atividades acontecem aqui no 6º andar, então é só circular
+pelo andar para encontrar cada ambiente.
 Sobre alimentação: o café de boas-vindas e o café da tarde são por
 nossa conta, e o almoço é por conta de cada participante. Se tiver
 dúvida, procure nossa equipe de voluntariado; visite os expositores e

@@ -1231,8 +1231,16 @@ body {
   border-radius: var(--radius-card);
   display: flex;
   align-items: center;
-  gap: 2.4cqw;
+  gap: 1.35cqw;
   padding: 0 1.8cqw;
+}
+
+.food-sep {
+  width: 0.075cqw;
+  height: 2.7cqw;
+  background: var(--line);
+  flex: none;
+  margin: 0 0.75cqw;
 }
 
 .food-icon {
