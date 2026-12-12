@@ -1,0 +1,1477 @@
+/* ============================================================
+   DevConverge LATAM HER 2026 — Apresentação de abertura
+   Design extraído do PowerPoint original.
+   Escala: 1 polegada = 7.5cqw | 1pt = 0.1041667cqw
+   ============================================================ */
+
+:root {
+  /* ==========================================================
+     DESIGN SYSTEM — DevConverge LATAM HER 2026
+     Paleta oficial extraída do PowerPoint de abertura.
+     O slide hiGen + HumaSynk segue a mesma paleta do evento;
+     apenas os logotipos do parceiro mantêm as cores originais.
+     ========================================================== */
+
+  /* Cores primárias e de destaque */
+  --red: #FF272B;            /* cor primária */
+  --red-soft: #FCE7E7;       /* fundo suave p/ números e ícones */
+  --dark: #111111;           /* fundo escuro oficial (capa/encerramento) */
+
+  /* Neutros */
+  --bg: #F8F6F1;             /* fundo claro dos slides de conteúdo */
+  --card: #FFFFFF;           /* superfície de cartões */
+  --card-soft: #F2EFEB;      /* superfície secundária */
+  --ink: #202020;            /* texto principal */
+  --gray: #5D5956;           /* texto secundário */
+  --line: #E4DED7;           /* bordas e divisórias */
+
+  /* Superfícies escuras (cartões de parceiros de marca escura) */
+  --dark-card: #242424;
+  --dark-card-line: #3B3937;
+
+  /* Texto sobre fundos escuros e sobre o vermelho */
+  --text-on-dark: #FFFFFF;
+  --text-on-dark-soft: #E4DFDA;
+  --text-on-dark-faint: #E7E2DD;
+  --text-on-dark-dim: #C9C4C0;
+
+  /* Palco (fora da área do slide) */
+  --stage-bg: #0c0c0c;
+
+  /* Tipografia */
+  --font-display: Arial, "Segoe UI", sans-serif;
+  --font-body: Aptos, "Segoe UI", Arial, sans-serif;
+
+  /* Escala tipográfica (unidades cqw — 1cqw = 1% da largura do slide).
+     Conversão: valor em pt do PPTX ÷ 9.6 = cqw. */
+  --fs-footer: 0.885cqw;        /* rodapé do slide */
+  --fs-label: 0.99cqw;          /* rótulo de cargo (ORGANIZAÇÃO) */
+  --fs-role: 1.02cqw;           /* nome de patrocinador */
+  --fs-kicker: 1.0417cqw;       /* eyebrow / selo CUPOM */
+  --fs-xs: 1.094cqw;            /* URLs curtas */
+  --fs-site: 1.125cqw;          /* domínio curto no cartão de benefício */
+  --fs-badge: 1.146cqw;         /* números de experiência, agradecimento */
+  --fs-card-name: 1.198cqw;     /* nome de comunidade */
+  --fs-caption: 1.25cqw;        /* legendas de benefício/acesso */
+  --fs-md: 1.354cqw;            /* etiquetas e kicker de encerramento */
+  --fs-meta: 1.458cqw;          /* data/local, passos numerados */
+  --fs-name: 1.51cqw;           /* nome de organizadora */
+  --fs-body: 1.5625cqw;         /* texto corrido em cartões */
+  --fs-guideline: 1.594cqw;     /* itens de orientação */
+  --fs-body-lg: 1.667cqw;       /* títulos de itens e cartões */
+  --fs-lede: 1.771cqw;          /* introduções e títulos de canal */
+  --fs-prose: 1.875cqw;         /* parágrafos de apoio */
+  --fs-prose-lg: 1.979cqw;      /* parágrafo "Por que HER?" */
+  --fs-intro: 2.083cqw;         /* introdução do slide 02 e destaques finais */
+  --fs-item-title: 2.292cqw;    /* títulos dentro de cartões */
+  --fs-title-xs: 2.5cqw;        /* chamada de workshop */
+  --fs-lead: 2.604cqw;          /* "DE DESCONTO", boas-vindas */
+  --fs-headline: 2.8125cqw;     /* manchete do voluntariado */
+  --fs-title-sm: 2.917cqw;      /* títulos de seção menores */
+  --fs-title-md: 3.0cqw;        /* variante .slide-title--sm */
+  --fs-closing-title: 3.125cqw; /* título do encerramento */
+  --fs-ideathon-head: 3.229cqw; /* "Grandes soluções..." */
+  --fs-statement-alt: 3.333cqw; /* "Aberto a todas as pessoas." */
+  --fs-statement: 3.4375cqw;    /* "Protagonizado por mulheres." */
+  --fs-title: 3.4cqw;           /* título padrão dos slides */
+  --fs-title-lg: 3.54cqw;       /* variante .slide-title--lg */
+  --fs-cover-name: 4.0625cqw;   /* DEVCONVERGE (capa) */
+  --fs-cover-edition: 4.479cqw; /* LATAM HER 2026 (capa) */
+  --fs-hero: 7.396cqw;          /* percentual de benefício */
+
+  /* Composição do slide 16:9 (13.333 × 7.5 pol.) */
+  --slide-w: 13.333in;
+  --slide-h: 7.5in;
+  --slide-margin-x: 5.55cqw;   /* margem lateral padrão */
+  --slide-content-w: 88.95cqw; /* largura útil entre margens */
+
+  /* Raios de borda */
+  --radius-card: 1.2cqw;
+  --radius-sm: 1cqw;
+  --radius-xs: 0.6cqw;
+  --radius-lg: 1.6cqw;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  background: var(--stage-bg);
+  font-family: var(--font-body);
+  color: var(--ink);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Palco / slides ---------- */
+
+.deck {
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+}
+
+.slide {
+  position: relative;
+  grid-area: 1 / 1;
+  width: min(100vw, calc(100dvh * 16 / 9));
+  aspect-ratio: 16 / 9;
+  container-type: inline-size;
+  background: var(--bg);
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(1.2cqw);
+  transition:
+    opacity 0.45s ease,
+    transform 0.45s ease,
+    visibility 0s linear 0.45s;
+}
+
+.slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition:
+    opacity 0.45s ease,
+    transform 0.45s ease,
+    visibility 0s;
+}
+
+.slide--dark { background: var(--dark); }
+
+/* ---------- Cabeçalho padrão dos slides de conteúdo ---------- */
+
+.kicker {
+  position: absolute;
+  left: var(--slide-margin-x);
+  top: 3.525cqw;
+}
+
+.kicker-text {
+  font-size: var(--fs-kicker);
+  font-weight: 700;
+  letter-spacing: 0.14cqw;
+  color: var(--red);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.slide-title {
+  position: absolute;
+  left: var(--slide-margin-x);
+  top: 6.225cqw;
+  width: 89.25cqw;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-title);
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.slide-title--sm { font-size: var(--fs-title-md); }
+.slide-title--lg { font-size: var(--fs-title-lg); }
+
+/* ---------- Slide 1 — Capa ---------- */
+
+.cover-eyebrow {
+  position: absolute;
+  left: var(--slide-margin-x);
+  top: 6.9cqw;
+  font-size: var(--fs-lede);
+  font-weight: 700;
+  letter-spacing: 0.35cqw;
+  text-transform: uppercase;
+  color: var(--text-on-dark-faint);
+}
+
+.cover-chevrons { color: var(--red); margin-right: 0.9cqw; }
+
+.cover-rule {
+  position: absolute;
+  left: var(--slide-margin-x);
+  top: 10.4cqw;
+  width: 21cqw;
+  height: 0.35cqw;
+  background: var(--red);
+}
+
+.cover-hero {
+  position: absolute;
+  left: 5.2cqw;
+  top: 12.3cqw;
+  display: flex;
+  align-items: baseline;
+}
+
+.cover-her {
+  font-family: var(--font-display);
+  font-size: 19cqw;
+  font-weight: 900;
+  letter-spacing: -0.5cqw;
+  line-height: 1;
+  color: var(--text-on-dark);
+}
+
+.cover-dot { color: var(--red); }
+
+.cover-tagline {
+  margin-left: 4cqw;
+  font-family: var(--font-display);
+  font-size: var(--fs-statement-alt);
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--text-on-dark-soft);
+}
+
+.cover-welcome {
+  position: absolute;
+  left: var(--slide-margin-x);
+  top: 33.8cqw;
+  width: 60cqw;
+  font-size: var(--fs-lead);
+  font-weight: 700;
+  color: var(--text-on-dark);
+  line-height: 1.25;
+}
+
+.cover-date {
+  position: absolute;
+  left: var(--slide-margin-x);
+  top: 42.3cqw;
+  font-size: var(--fs-lede);
+  font-weight: 700;
+  color: var(--text-on-dark-faint);
+}
+
+.cover-venue {
+  position: absolute;
+  left: var(--slide-margin-x);
+  top: 45.1cqw;
+  width: 60cqw;
+  font-size: var(--fs-meta);
+  color: var(--text-on-dark-dim);
+  line-height: 1.35;
+}
+
+/* ---------- Slide 2 — Pilares oficiais ---------- */
+
+.lede {
+  position: absolute;
+  left: 5.85cqw;
+  top: 12.9cqw;
+  width: 86.25cqw;
+  font-size: var(--fs-intro);
+  color: var(--gray);
+  line-height: 1.4;
+}
+
+.pillar {
+  position: absolute;
+  top: 22.875cqw;
+  width: 19.875cqw;
+  height: 18.15cqw;
+  background: var(--card);
+  border-radius: var(--radius-card);
+  box-shadow: 0 0.3cqw 1.2cqw rgba(32, 32, 32, 0.05);
+}
+.p1 { left: 5.85cqw; } .p2 { left: 27.975cqw; } .p3 { left: 50.1cqw; } .p4 { left: 72.225cqw; }
+
+.pillar-title {
+  position: absolute;
+  top: 4.275cqw;
+  left: 1.875cqw;
+  width: 16.275cqw;
+  font-size: var(--fs-item-title);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.pillar-desc {
+  position: absolute;
+  top: 9.525cqw;
+  left: 1.875cqw;
+  width: 16.2cqw;
+  font-size: var(--fs-body);
+  color: var(--gray);
+  line-height: 1.45;
+}
+
+.editions-label {
+  position: absolute;
+  left: 5.85cqw;
+  top: 44.1cqw;
+  font-size: var(--fs-kicker);
+  font-weight: 700;
+  letter-spacing: 0.14cqw;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.edition {
+  position: absolute;
+  top: 46.5cqw;
+  width: 28.03cqw;
+  height: 5.4cqw;
+  background: var(--card);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.35cqw;
+  padding: 0 1.8cqw;
+}
+.ed1 { left: 5.85cqw; } .ed2 { left: 35.28cqw; } .ed3 { left: 64.71cqw; }
+
+.edition-name {
+  font-size: var(--fs-card-name);
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.edition-detail {
+  font-size: var(--fs-xs);
+  color: var(--gray);
+  white-space: nowrap;
+}
+
+.edition--current {
+  box-shadow: inset 0 0 0 0.2cqw var(--red);
+}
+
+.edition--current .edition-name { color: var(--red); }
+
+.edition-tag {
+  margin-left: 0.9cqw;
+  font-size: var(--fs-label);
+  font-weight: 700;
+  letter-spacing: 0.08cqw;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+/* ---------- Slide 3 — Por que HER? ---------- */
+
+.why-msg {
+  position: absolute;
+  left: 5.85cqw;
+  top: 14cqw;
+  width: 88cqw;
+  font-family: var(--font-display);
+  font-size: var(--fs-statement);
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.15;
+}
+.why-msg-red { color: var(--red); }
+
+.why-card {
+  position: absolute;
+  top: 30.9cqw;
+  width: 27.15cqw;
+  height: 17.2cqw;
+  background: var(--card);
+  border-radius: var(--radius-card);
+  box-shadow: 0 0.3cqw 1.2cqw rgba(32, 32, 32, 0.05);
+}
+.w1, .v1 { left: 5.85cqw; } .w2, .v2 { left: 35.4cqw; } .w3, .v3 { left: 64.95cqw; }
+
+.why-bar {
+  position: absolute;
+  top: 2.85cqw;
+  left: 1.875cqw;
+  width: 2.4cqw;
+  height: 0.35cqw;
+  background: var(--red);
+}
+
+.why-card-title {
+  position: absolute;
+  top: 5cqw;
+  left: 1.875cqw;
+  width: 23.4cqw;
+  font-size: var(--fs-lede);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.why-card-desc {
+  position: absolute;
+  top: 8.2cqw;
+  left: 1.875cqw;
+  width: 23.4cqw;
+  font-size: var(--fs-body);
+  color: var(--gray);
+  line-height: 1.45;
+}
+
+/* ---------- Slide 4 — Organizadoras ---------- */
+
+.team-lede {
+  position: absolute;
+  left: 5.85cqw;
+  top: 12.15cqw;
+  width: 85.5cqw;
+  font-size: var(--fs-lede);
+  color: var(--gray);
+}
+
+.member {
+  position: absolute;
+  top: 17.4cqw;
+  width: 17.1cqw;
+  height: 28.65cqw;
+  background: var(--card);
+  border: 0.075cqw solid var(--line);
+  border-radius: var(--radius-card);
+}
+.m1 { left: 5.25cqw; } .m2 { left: 23.7cqw; } .m3 { left: 42.15cqw; }
+.m4 { left: 60.6cqw; } .m5 { left: 79.05cqw; }
+
+.member-photo {
+  position: absolute;
+  top: 2.25cqw;
+  left: 1.95cqw;
+  width: 13.2cqw;
+  height: 13.2cqw;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.member-name {
+  position: absolute;
+  top: 18.9cqw;
+  left: 0.9cqw;
+  width: 15.3cqw;
+  text-align: center;
+  font-size: var(--fs-name);
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.member-role {
+  position: absolute;
+  top: 23.2cqw;
+  left: 0.9cqw;
+  width: 15.3cqw;
+  text-align: center;
+  font-size: var(--fs-label);
+  color: var(--gray);
+  line-height: 1.3;
+}
+
+.member-community {
+  position: absolute;
+  top: 26.5cqw;
+  left: 0.9cqw;
+  width: 15.3cqw;
+  text-align: center;
+  font-size: var(--fs-card-name);
+  font-weight: 700;
+  letter-spacing: 0.05cqw;
+  text-transform: uppercase;
+  color: var(--red);
+  line-height: 1.3;
+}
+
+/* ---------- Slide 5 — Agradecimento ---------- */
+
+.vol-lede {
+  position: absolute;
+  left: 5.85cqw;
+  top: 19.5cqw;
+  width: 82cqw;
+  font-size: var(--fs-lede);
+  color: var(--gray);
+  line-height: 1.55;
+}
+
+/* ---------- Slide 6 — Comunidades ---------- */
+
+.community-grid {
+  position: absolute;
+  left: 5.55cqw;
+  top: 14.4cqw;
+  width: 88.9cqw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.4cqw;
+}
+
+.community-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3cqw;
+}
+
+.community {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9cqw;
+  height: 8.4cqw;
+}
+
+.community img {
+  max-width: 20cqw;
+  max-height: 6cqw;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.community--framed img {
+  border-radius: var(--radius-sm);
+  mix-blend-mode: normal;
+}
+
+.community--feat {
+  height: 9.6cqw;
+}
+
+.community--feat img {
+  max-width: 24cqw;
+  max-height: 7.4cqw;
+}
+
+.community-name {
+  font-size: var(--fs-card-name);
+  font-weight: 700;
+  color: var(--gray);
+  text-align: center;
+}
+
+/* ---------- Slide 7 — Patrocinadores ---------- */
+
+.sponsor-grid {
+  position: absolute;
+  left: 5.4cqw;
+  top: 13.35cqw;
+  width: 87.15cqw;
+  height: 28.8cqw;
+  display: grid;
+  grid-template-columns: repeat(4, 21.15cqw);
+  grid-template-rows: repeat(4, 7.2cqw);
+  column-gap: 1.35cqw;
+  row-gap: 0.9cqw;
+}
+
+.sponsor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5cqw;
+}
+
+.sponsor--dark {
+  background: var(--dark-card);
+  border-radius: var(--radius-sm);
+}
+
+.sponsor img {
+  max-width: 80%;
+  max-height: 3.6cqw;
+  object-fit: contain;
+}
+
+/* 14 marcas: os dois últimos ficam centrados na fileira final */
+.sponsor-grid > .sponsor:nth-last-child(2) { grid-column-start: 2; }
+
+.sponsor-name {
+  font-size: var(--fs-label);
+  font-weight: 700;
+  color: var(--gray);
+  text-align: center;
+}
+.sponsor--dark .sponsor-name { color: var(--text-on-dark); }
+
+.sponsor--big img {
+  max-width: 88%;
+  max-height: 4.8cqw;
+}
+
+.sponsor-thanks {
+  position: absolute;
+  left: var(--slide-margin-x);
+  top: 46.8cqw;
+  width: 86cqw;
+  height: 5.6cqw;
+  display: flex;
+  align-items: center;
+  gap: 2.4cqw;
+  font-size: var(--fs-body);
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--card);
+  border-radius: var(--radius-card);
+  box-shadow: 0 0.3cqw 1.2cqw rgba(32, 32, 32, 0.05);
+  padding: 0 2.4cqw;
+}
+.sponsor-thanks-bar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0.55cqw;
+  background: var(--red);
+  border-radius: var(--radius-card) 0 0 var(--radius-card);
+  flex: none;
+}
+.sponsor-thanks img {
+  height: 3.4cqw;
+  width: auto;
+  flex: none;
+}
+
+/* ---------- Slides de benefício (Casa do Código / Tech Leads) ---------- */
+
+.benefit-hero {
+  position: absolute;
+  left: 5.85cqw;
+  top: 13.2cqw;
+  width: 55.875cqw;
+  height: 18.375cqw;
+  background: var(--red);
+  border-radius: var(--radius-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.4cqw;
+}
+
+.benefit-percent {
+  font-family: var(--font-display);
+  font-size: var(--fs-hero);
+  font-weight: 700;
+  color: var(--text-on-dark);
+  line-height: 1;
+}
+
+.benefit-label {
+  font-size: var(--fs-lead);
+  font-weight: 700;
+  color: var(--text-on-dark);
+  line-height: 1.15;
+}
+
+.benefit-tag {
+  position: absolute;
+  left: 5.85cqw;
+  top: 33.9cqw;
+  width: 55.875cqw;
+  text-align: center;
+  font-size: var(--fs-kicker);
+  font-weight: 700;
+  letter-spacing: 0.22cqw;
+  color: var(--red);
+}
+
+.benefit-coupon {
+  position: absolute;
+  left: 5.85cqw;
+  top: 36.225cqw;
+  width: 55.875cqw;
+  height: 5.625cqw;
+  background: var(--card);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-item-title);
+  font-weight: 700;
+  letter-spacing: 0.3cqw;
+  color: var(--ink);
+}
+
+.benefit-terms {
+  position: absolute;
+  left: 5.85cqw;
+  top: 43.875cqw;
+  width: 55.875cqw;
+  text-align: center;
+  font-size: var(--fs-body);
+  color: var(--gray);
+  line-height: 1.45;
+}
+
+.benefit-url {
+  position: absolute;
+  left: 5.85cqw;
+  top: 48.675cqw;
+  width: 55.875cqw;
+  text-align: center;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.benefit-card {
+  position: absolute;
+  left: 64.125cqw;
+  top: 13.35cqw;
+  width: 29.4cqw;
+  height: 36.75cqw;
+  background: var(--card);
+  border-radius: var(--radius-card);
+  box-shadow: 0 0.3cqw 1.2cqw rgba(32, 32, 32, 0.06);
+}
+
+.benefit-logo {
+  position: absolute;
+  left: 10.65cqw;
+  top: 2.025cqw;
+  width: 8.1cqw;
+  height: 10.125cqw;
+  object-fit: contain;
+}
+
+.benefit-qr {
+  position: absolute;
+  left: 8.85cqw;
+  top: 17.025cqw;
+  width: 11.625cqw;
+  height: 11.625cqw;
+  padding: 0.6cqw;
+  background: var(--card);
+  border-radius: var(--radius-xs);
+  object-fit: contain;
+}
+
+.benefit-scan {
+  position: absolute;
+  left: 2.325cqw;
+  top: 31.35cqw;
+  width: 24.75cqw;
+  text-align: center;
+  font-size: var(--fs-caption);
+  color: var(--gray);
+}
+
+/* ---------- Slide 10 — Oferta hiGen + HumaSynk ----------
+   Slide escuro do design system: os logotipos do parceiro são claros
+   e exigem fundo escuro. Cores e componentes seguem os tokens do deck. */
+
+.offer-title {
+  width: 56cqw;
+}
+.offer-accent { color: var(--red); }
+
+.offer-logos {
+  position: absolute;
+  left: var(--slide-margin-x);
+  top: 20cqw;
+  width: 55.875cqw;
+  height: 11.5cqw;
+  background: var(--dark);
+  border-radius: var(--radius-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.4cqw;
+}
+.offer-logos img { height: 3.2cqw; width: auto; object-fit: contain; }
+.offer-logos .offer-times {
+  font-size: var(--fs-md);
+  color: var(--text-on-dark-dim);
+}
+
+.offer-stat {
+  position: absolute;
+  left: var(--slide-margin-x);
+  top: 33.4cqw;
+  width: 55.875cqw;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: var(--fs-lead);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.offer-text {
+  position: absolute;
+  left: var(--slide-margin-x);
+  top: 38.2cqw;
+  width: 55.875cqw;
+  text-align: center;
+  font-size: var(--fs-prose);
+  color: var(--gray);
+  line-height: 1.5;
+}
+
+/* Cartão branco reutiliza a geometria de .benefit-card */
+.offer-card .oc-title {
+  position: absolute;
+  left: 0;
+  top: 4.5cqw;
+  width: 100%;
+  text-align: center;
+  font-size: var(--fs-body-lg);
+  font-weight: 700;
+  color: var(--ink);
+}
+.offer-card .oc-qr {
+  position: absolute;
+  left: 6.7cqw;
+  top: 9cqw;
+  width: 16cqw;
+  height: 16cqw;
+  border-radius: var(--radius-xs);
+}
+.offer-card .oc-scan {
+  position: absolute;
+  left: 0;
+  top: 26.5cqw;
+  width: 100%;
+  text-align: center;
+  font-size: var(--fs-caption);
+  color: var(--gray);
+}
+.offer-card .oc-link {
+  position: absolute;
+  left: 0;
+  top: 30cqw;
+  width: 100%;
+  text-align: center;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+}
+.offer-card .oc-link:hover { color: var(--red); }
+
+/* ---------- Slide 11 — Experiências ---------- */
+
+.experience-lede {
+  position: absolute;
+  left: 5.85cqw;
+  top: 12.15cqw;
+  width: 85.5cqw;
+  font-size: var(--fs-lede);
+  color: var(--gray);
+}
+
+.experience-grid { position: absolute; inset: 0; }
+
+.exp-card {
+  position: absolute;
+  width: 19.05cqw;
+  height: 14.4cqw;
+  background: var(--card);
+  border: 0.075cqw solid var(--line);
+  border-radius: var(--radius-card);
+  display: flex;
+  align-items: flex-start;
+  gap: 1.65cqw;
+  padding: 2.1cqw 1.65cqw 0;
+}
+
+.e1 { left: 6cqw; top: 18.3cqw; }
+.e2 { left: 28.95cqw; top: 18.3cqw; }
+.e3 { left: 51.9cqw; top: 18.3cqw; }
+.e4 { left: 74.85cqw; top: 18.3cqw; }
+.e5 { left: 17.4cqw; top: 35.4cqw; }
+.e6 { left: 40.35cqw; top: 35.4cqw; }
+.e7 { left: 63.3cqw; top: 35.4cqw; }
+
+.exp-icon {
+  width: 4.2cqw;
+  height: 4.2cqw;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--red);
+}
+.exp-icon svg { width: 100%; height: 100%; }
+
+.exp-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9cqw;
+  padding-top: 0.45cqw;
+}
+
+.exp-name {
+  font-size: var(--fs-body-lg);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.exp-desc {
+  font-size: var(--fs-md);
+  color: var(--gray);
+  line-height: 1.35;
+}
+
+/* ---------- Slide 12 — Ideathon ---------- */
+
+.ideathon-head {
+  position: absolute;
+  left: 6.15cqw;
+  top: 13.5cqw;
+  width: 48cqw;
+  font-family: var(--font-display);
+  font-size: var(--fs-ideathon-head);
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.1;
+}
+
+.ideathon-text {
+  position: absolute;
+  left: 6.3cqw;
+  top: 24cqw;
+  width: 46.125cqw;
+  font-size: var(--fs-prose);
+  color: var(--gray);
+  line-height: 1.5;
+}
+
+.ideathon-all {
+  position: absolute;
+  left: 6.15cqw;
+  top: 33.5cqw;
+  width: 47.1cqw;
+  height: 6.15cqw;
+  background: var(--card);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  padding-left: 2.25cqw;
+  font-size: var(--fs-body-lg);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.ideathon-steps {
+  position: absolute;
+  left: 6.15cqw;
+  top: 42.3cqw;
+  width: 86.025cqw;
+  display: flex;
+  gap: 2.4cqw;
+}
+
+.ideathon-step {
+  flex: 1;
+  height: 8.4cqw;
+  background: var(--card);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  gap: 1.65cqw;
+  padding: 0 1.8cqw;
+}
+
+.istep-num {
+  width: 3.3cqw;
+  height: 3.3cqw;
+  border-radius: 50%;
+  background: var(--red);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-body);
+  font-weight: 700;
+  color: var(--text-on-dark);
+  flex: none;
+}
+
+.istep-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45cqw;
+}
+
+.istep-title {
+  font-size: var(--fs-body);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.istep-desc {
+  font-size: var(--fs-md);
+  color: var(--gray);
+  line-height: 1.3;
+}
+
+.ideathon-card {
+  position: absolute;
+  left: 60.6cqw;
+  top: 13.95cqw;
+  width: 30.9cqw;
+  height: 26.1cqw;
+  background: var(--card);
+  border: 0.075cqw solid var(--line);
+  border-radius: var(--radius-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ideathon-logo {
+  margin-top: 3.6cqw;
+  width: 13.65cqw;
+  height: 13.65cqw;
+  object-fit: contain;
+}
+
+.ideathon-partner-label {
+  margin-top: 4.5cqw;
+  font-size: var(--fs-md);
+  color: var(--gray);
+}
+
+.ideathon-partner {
+  font-size: var(--fs-intro);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* ---------- Slide 13 — Workshop Connect Byte ---------- */
+
+.workshop-lede {
+  position: absolute;
+  left: 6.15cqw;
+  top: 12.9cqw;
+  width: 54.75cqw;
+  font-family: var(--font-display);
+  font-size: var(--fs-title-xs);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.workshop-text {
+  position: absolute;
+  left: 6.3cqw;
+  top: 18.15cqw;
+  width: 49.125cqw;
+  font-size: var(--fs-prose);
+  color: var(--gray);
+  line-height: 1.45;
+}
+
+.workshop-seats {
+  position: absolute;
+  left: 61.8cqw;
+  top: 12.9cqw;
+  width: 28.8cqw;
+  height: 7.875cqw;
+  background: var(--red);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3cqw;
+  color: var(--text-on-dark);
+}
+
+.workshop-step {
+  position: absolute;
+  left: 6.3cqw;
+  width: 53.625cqw;
+  height: 5.85cqw;
+  background: var(--card);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  gap: 1.8cqw;
+  padding-left: 1.8cqw;
+}
+.ws1 { top: 31.5cqw; }
+.ws2 { top: 39.4cqw; }
+
+.workshop-step span {
+  font-size: var(--fs-body-lg);
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.workshop-seats .ws-num {
+  font-family: var(--font-display);
+  font-size: var(--fs-cover-name);
+  font-weight: 700;
+  color: var(--text-on-dark);
+  line-height: 1;
+}
+.workshop-seats .ws-label {
+  font-size: var(--fs-md);
+  font-weight: 700;
+  letter-spacing: 0.12cqw;
+  color: var(--text-on-dark);
+}
+
+.workshop-card {
+  position: absolute;
+  left: 61.8cqw;
+  top: 24.6cqw;
+  width: 28.8cqw;
+  height: 26cqw;
+  background: var(--card);
+  border: 0.075cqw solid var(--line);
+  border-radius: var(--radius-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2cqw;
+}
+
+.workshop-card img {
+  width: 23.1cqw;
+  height: 11.55cqw;
+  object-fit: contain;
+}
+
+.workshop-card .community-name { font-size: var(--fs-lede); color: var(--ink); }
+
+/* ---------- Slide 14 — Orientações ---------- */
+
+.guidelines-title { font-size: var(--fs-title-sm); }
+
+.guideline-grid {
+  position: absolute;
+  left: 6.15cqw;
+  top: 14.1cqw;
+  width: 86.025cqw;
+  display: grid;
+  grid-template-columns: repeat(2, 43.05cqw);
+  column-gap: 2.55cqw;
+  row-gap: 2.475cqw;
+}
+
+.guideline {
+  position: relative;
+  height: 8.625cqw;
+  background: var(--card);
+  border-radius: var(--radius-card);
+  display: flex;
+  align-items: center;
+  gap: 2.4cqw;
+  padding-left: 1.8cqw;
+}
+
+.guideline-dot {
+  width: 3.6cqw;
+  height: 3.6cqw;
+  border-radius: 50%;
+  background: var(--red-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-body);
+  font-weight: 700;
+  color: var(--red);
+  flex: none;
+}
+
+.guideline span {
+  font-size: var(--fs-guideline);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.food-note {
+  position: absolute;
+  left: 6.15cqw;
+  top: 47.1cqw;
+  width: 86.025cqw;
+  height: 4.6cqw;
+  background: var(--card-soft);
+  border-radius: var(--radius-card);
+  display: flex;
+  align-items: center;
+  gap: 2.4cqw;
+  padding: 0 1.8cqw;
+}
+
+.food-icon {
+  width: 3.6cqw;
+  height: 3.6cqw;
+  border-radius: 50%;
+  background: var(--red-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--red);
+  flex: none;
+}
+
+.food-icon svg { width: 2cqw; height: 2cqw; }
+
+.food-text {
+  font-size: var(--fs-guideline);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* ---------- Slide 15 — Acesso rápido ---------- */
+
+.channel-grid {
+  position: absolute;
+  left: 5.85cqw;
+  top: 12.6cqw;
+  width: 87.15cqw;
+  display: grid;
+  grid-template-columns: repeat(2, 43.95cqw);
+  column-gap: 2.7cqw;
+}
+
+.channel {
+  height: 37.35cqw;
+  background: var(--card);
+  border: 0.075cqw solid var(--line);
+  border-radius: var(--radius-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1.95cqw;
+  gap: 2.4cqw;
+}
+
+.channel-title {
+  font-size: var(--fs-lede);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.channel img {
+  width: 19.125cqw;
+  height: 19.125cqw;
+}
+
+.channel-scan {
+  font-size: var(--fs-caption);
+  color: var(--gray);
+  margin-top: -0.9cqw;
+}
+
+.channel-url {
+  font-size: var(--fs-xs);
+  color: var(--gray);
+  word-break: break-all;
+  text-align: center;
+  padding: 0 2cqw;
+}
+a.channel-url {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 0.1cqw solid var(--line);
+}
+a.channel-url:hover { border-bottom-color: var(--red); }
+
+/* ---------- Slide 16 — Abertura oficial ---------- */
+
+.closing-kicker {
+  position: absolute;
+  left: 6cqw;
+  top: 10.65cqw;
+  font-size: var(--fs-md);
+  font-weight: 700;
+  letter-spacing: 0.24cqw;
+  color: var(--red);
+}
+
+.closing-title {
+  position: absolute;
+  left: 6cqw;
+  top: 15.225cqw;
+  width: 52.65cqw;
+  font-family: var(--font-display);
+  font-size: var(--fs-closing-title);
+  font-weight: 700;
+  color: var(--text-on-dark);
+  line-height: 1.18;
+}
+
+.closing-sub {
+  position: absolute;
+  left: 6.15cqw;
+  top: 33.225cqw;
+  width: 51.75cqw;
+  font-size: var(--fs-prose);
+  color: var(--text-on-dark-soft);
+  line-height: 1.4;
+}
+
+.closing-out {
+  position: absolute;
+  left: 6.15cqw;
+  top: 40.875cqw;
+  width: 50.625cqw;
+  font-size: var(--fs-intro);
+  font-weight: 700;
+  color: var(--text-on-dark);
+}
+
+.closing-brand {
+  position: absolute;
+  left: 62.55cqw;
+  top: 15.2cqw;
+}
+
+.closing-brand-eyebrow {
+  font-size: var(--fs-lede);
+  font-weight: 700;
+  letter-spacing: 0.3cqw;
+  text-transform: uppercase;
+  color: var(--text-on-dark-dim);
+}
+
+.closing-brand-eyebrow span { color: var(--red); margin-right: 0.7cqw; }
+
+.closing-her {
+  margin-top: 1.5cqw;
+  font-family: var(--font-display);
+  font-size: 11cqw;
+  font-weight: 900;
+  letter-spacing: -0.3cqw;
+  line-height: 1;
+  color: var(--text-on-dark);
+}
+
+.closing-her span { color: var(--red); }
+
+.closing-brand-tag {
+  margin-top: 1.8cqw;
+  font-size: var(--fs-lede);
+  font-weight: 700;
+  color: var(--text-on-dark-soft);
+}
+
+/* ---------- Divisor de seção (benefícios) ---------- */
+
+.divider-kicker {
+  position: absolute;
+  left: 6cqw;
+  top: 12.6cqw;
+  font-size: var(--fs-md);
+  font-weight: 700;
+  letter-spacing: 0.24cqw;
+  text-transform: uppercase;
+  color: var(--text-on-dark-dim);
+}
+
+.divider-kicker span { color: var(--red); margin-right: 0.7cqw; }
+
+.divider-rule {
+  position: absolute;
+  left: 6cqw;
+  top: 16.2cqw;
+  width: 9cqw;
+  height: 0.45cqw;
+  background: var(--red);
+}
+
+.divider-title {
+  position: absolute;
+  left: 6cqw;
+  top: 18.6cqw;
+  font-family: var(--font-display);
+  font-size: 8.4cqw;
+  font-weight: 900;
+  letter-spacing: -0.2cqw;
+  line-height: 1.06;
+  color: var(--text-on-dark);
+}
+
+.divider-title span { color: var(--red); }
+
+.divider-sub {
+  position: absolute;
+  left: 6.15cqw;
+  top: 39cqw;
+  width: 62cqw;
+  font-size: var(--fs-prose);
+  color: var(--text-on-dark-soft);
+  line-height: 1.4;
+}
+
+/* ---------- Controles de navegação ---------- */
+
+.controls {
+  position: fixed;
+  right: 1.2rem;
+  bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  z-index: 50;
+}
+
+.controls button {
+  width: 2.6rem;
+  height: 2.6rem;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--text-on-dark);
+  font-size: 1.1rem;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: background 0.15s ease;
+}
+
+.controls button:hover { background: rgba(255, 255, 255, 0.28); }
+.controls button:focus-visible {
+  outline: 3px solid var(--text-on-dark);
+  outline-offset: 2px;
+}
+
+.counter {
+  color: var(--text-on-dark);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.85;
+  min-width: 4.5rem;
+  text-align: center;
+}
+
+.controls .hint {
+  color: var(--text-on-dark);
+  font-size: 0.72rem;
+  opacity: 0.55;
+  margin-right: 0.4rem;
+  white-space: nowrap;
+}
+
+/* ---------- Impressão / PDF ---------- */
+
+@page {
+  size: 13.333in 7.5in;
+  margin: 0;
+}
+
+@media print {
+  body { overflow: visible; background: var(--card); }
+  .deck { display: block; height: auto; }
+  .slide {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    transition: none !important;
+    width: var(--slide-w);
+    height: var(--slide-h);
+    aspect-ratio: auto;
+    page-break-after: always;
+    break-after: page;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .slide:last-child { page-break-after: auto; break-after: auto; }
+  .controls { display: none !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
