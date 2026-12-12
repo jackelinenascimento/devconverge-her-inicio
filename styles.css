@@ -948,6 +948,7 @@ body {
   font-size: var(--fs-body-lg);
   font-weight: 700;
   color: var(--ink);
+  box-shadow: inset 0.55cqw 0 0 var(--red);
 }
 
 .ideathon-steps {
@@ -1007,32 +1008,45 @@ body {
   left: 60.6cqw;
   top: 13.95cqw;
   width: 30.9cqw;
-  height: 26.1cqw;
-  background: var(--card);
-  border: 0.075cqw solid var(--line);
+  height: 36.75cqw;
+  background: #2a1655;
   border-radius: var(--radius-card);
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
+  gap: 1.5cqw;
+}
+
+.ideathon-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 6cqw;
+  height: 0.45cqw;
+  transform: translateX(-50%);
+  background: var(--red);
+  border-radius: 0 0 0.3cqw 0.3cqw;
 }
 
 .ideathon-logo {
-  margin-top: 3.6cqw;
-  width: 13.65cqw;
-  height: 13.65cqw;
+  width: 15cqw;
+  height: 15cqw;
   object-fit: contain;
+  border-radius: var(--radius-sm);
 }
 
 .ideathon-partner-label {
-  margin-top: 4.5cqw;
+  margin-top: 2.4cqw;
   font-size: var(--fs-md);
-  color: var(--gray);
+  color: #b9a6ff;
 }
 
 .ideathon-partner {
   font-size: var(--fs-intro);
   font-weight: 700;
-  color: var(--ink);
+  color: var(--text-on-dark);
 }
 
 /* ---------- Slide 13 — Workshop Connect Byte ---------- */
