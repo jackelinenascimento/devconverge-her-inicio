@@ -109,7 +109,8 @@ converse com as pessoas. O dia é de vocês."
 "E tem uma experiência que a gente quer que todo mundo viva: o
 Ideathon, uma atividade colaborativa em parceria com a WoHackers para
 transformar ideias em propostas de soluções — e ainda concorrer a
-premiações. Funciona assim: em grupo, vocês escolhem um problema,
+premiações. O tema do desafio é 'IA sem viés de gênero'. Funciona
+assim: em grupo, vocês escolhem um problema dentro desse tema,
 constroem a proposta e submetem — as melhores são escolhidas para o
 pitch final. Grandes soluções começam com boas ideias. E todas as
 pessoas podem participar!"
