@@ -1275,6 +1275,11 @@ body {
   column-gap: 2.7cqw;
 }
 
+.channel-grid--solo {
+  grid-template-columns: 43.95cqw;
+  justify-content: center;
+}
+
 .channel {
   height: 37.35cqw;
   background: var(--card);

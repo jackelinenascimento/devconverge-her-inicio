@@ -147,6 +147,20 @@ de WhatsApp pelo QR Code ao lado. Escaneie agora."
 pessoas. Que seja um dia de aprendizado, de conexões e de novas
 possibilidades. Um excelente evento para todas as pessoas!"
 
+## Slide 19 — Encerramento (usar no fim do evento)
+
+"E chegamos ao fim deste dia incrível. Este dia foi construído por
+todas as pessoas — cada participante, cada pessoa que palestrou,
+mentorou, facilitou e colaborou. Gratidão imensa! Nos vemos na
+próxima edição do DevConverge LATAM!"
+
+## Slide 20 — Feedback e sorteio (usar no fim do evento)
+
+"Antes de ir embora, um último pedido: aponte a câmera para o QR Code
+e responda nosso formulário de feedback — leva dois minutos. E tem
+um incentivo: todas as pessoas que responderem entram automaticamente
+no sorteio dos brindes!"
+
 ---
 
 **Observações para quem apresentar**

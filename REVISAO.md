@@ -349,3 +349,11 @@ contact sheet regenerado.
 - **Slide 15**: texto cita oficina de eletrônica; segunda faixa de
   info (vagas limitadas); card Connect Byte mais alto.
 - **Slide 17**: legenda "Aponte a câmera para acessar" nos QRs.
+
+## Rodada — Encerramento e feedback
+
+- Slide 19 (novo): encerramento escuro espelhando a abertura oficial —
+  "Este dia foi construído por todas as pessoas." + HER.
+- Slide 20 (novo): formulário de feedback com QR Code
+  (forms.gle/ouQPs7vwRei2rrn68) — "Responda e concorra aos brindes!"
+- QR gerado localmente (scripts usam python-qrcode). Deck: 20 slides.
