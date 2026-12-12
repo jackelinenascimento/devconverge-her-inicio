@@ -1009,7 +1009,8 @@ body {
   top: 13.95cqw;
   width: 30.9cqw;
   height: 36.75cqw;
-  background: #2a1655;
+  background: #f1ecfd;
+  border: 0.075cqw solid #ddd2f5;
   border-radius: var(--radius-card);
   display: flex;
   flex-direction: column;
@@ -1040,13 +1041,13 @@ body {
 .ideathon-partner-label {
   margin-top: 2.4cqw;
   font-size: var(--fs-md);
-  color: #b9a6ff;
+  color: #7c5cc9;
 }
 
 .ideathon-partner {
   font-size: var(--fs-intro);
   font-weight: 700;
-  color: var(--text-on-dark);
+  color: #4c1d95;
 }
 
 /* ---------- Slide 13 — Workshop Connect Byte ---------- */
