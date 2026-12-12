@@ -109,7 +109,9 @@ converse com as pessoas. O dia é de vocês."
 "E tem uma experiência que a gente quer que todo mundo viva: o
 Ideathon, uma atividade colaborativa em parceria com a WoHackers para
 transformar ideias em propostas de soluções — e ainda concorrer a
-premiações. Grandes soluções começam com boas ideias. E todas as
+premiações. Funciona assim: em grupo, vocês escolhem um problema,
+constroem a proposta e submetem — as melhores são escolhidas para o
+pitch final. Grandes soluções começam com boas ideias. E todas as
 pessoas podem participar!"
 
 ## Slide 15 — Workshop Connect Byte
